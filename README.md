@@ -1,40 +1,38 @@
 # Boston Finance Jobs
 
-**36 open roles at 22 employers** · updated December 17, 2026
+**34 open roles at 21 employers** · updated December 17, 2026
 
 Every open finance role in Boston: asset managers, private equity, investment banks and real estate finance.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Bain Capital (5), MFS Investment Management (4), State Street (4), Stifel (3), HarbourVest (2), William Blair (2), Man Group (1), Fidelity Investments (1)
+**Most openings right now:** Bain Capital (5), MFS Investment Management (4), State Street (4), Stifel (3), William Blair (2), Fidelity Investments (1), Man Group (1), HarbourVest (1)
 
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
 
 | Firm | Role | Location | Experience / class | Posted |
 |---|---|---|---|---|
+| [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Real Estate Asset Management Analyst | Boston | 0-2 yrs | 2026-12-16 |
 | Man Group | Equity/Derivatives Trader | Boston | 3+ yrs | 2026-12-16 |
 | [Stifel](https://www.bellavego.com/firms/stifel?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | IB Associate - Consumer | Boston | 1+ yr | 2026-12-16 |
-| [Fidelity Investments](https://www.bellavego.com/firms/fidelity-investments?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Real Estate Asset Management Analyst | Boston | 0-2 yrs | 2026-12-15 |
+| HarbourVest | Associate, Evergreen Portfolio Management - Investment Data | Boston | 2+ yrs | 2026-12-15 |
 | [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Senior Client Executive - Commercial Real Estate, Commercial Core - Executive Director | Boston | 8+ yrs | 2026-12-15 |
-| [Bain Capital](https://www.bellavego.com/firms/bain-capital?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Senior Finance Associate - Real Estate | Boston | 3+ yrs | 2026-12-14 |
-| HarbourVest | Associate, Evergreen Portfolio Management - Investment Data | Boston | 2+ yrs | 2026-12-14 |
-| HarbourVest | Associate, Evergreen Portfolio Management | Boston | 2+ yrs | 2026-12-14 |
+| [Bain Capital](https://www.bellavego.com/firms/bain-capital?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Senior Finance Associate - Real Estate | Boston | 2+ yrs | 2026-12-14 |
 | [Ares Management](https://www.bellavego.com/firms/ares-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Vice President, Credit, Direct Lending | Boston | 5+ yrs | 2026-12-11 |
 | [MFS Investment Management](https://www.bellavego.com/firms/mfs-investment-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Fixed Income Research Analyst - Municipal Bonds | Boston | 0-2 yrs | 2026-12-10 |
 | [MFS Investment Management](https://www.bellavego.com/firms/mfs-investment-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Equity Research Analyst - REITs | Boston | 0-2 yrs | 2026-12-10 |
-| [MFS Investment Management](https://www.bellavego.com/firms/mfs-investment-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Quantitative Research Analyst | Boston | 5+ yrs | 2026-12-10 |
+| [MFS Investment Management](https://www.bellavego.com/firms/mfs-investment-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Quantitative Research Analyst | Boston | 0-2 yrs | 2026-12-10 |
 | [MFS Investment Management](https://www.bellavego.com/firms/mfs-investment-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Equity Institutional Portfolio Manager | Boston | 0-2 yrs | 2026-12-10 |
 | Geode Capital | Trader | Boston | 5+ yrs | 2026-12-09 |
 | [State Street](https://www.bellavego.com/firms/state-street?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Senior Quantitative Researcher, VP | Boston | 5+ yrs | 2026-12-09 |
 | [State Street](https://www.bellavego.com/firms/state-street?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Sub Advisory Account Executive, VP II - State Street Investment Management | Boston | 10+ yrs | 2026-12-07 |
 | [Wellington Management](https://www.bellavego.com/firms/wellington-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Quantitative Research Analyst | Boston | 0-2 yrs | 2026-12-03 |
 | [Piper Sandler](https://www.bellavego.com/firms/piper-sandler/2028-summer?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Campus Recruiting - 2028 Investment Banking Summer Analyst - Boston, MA | Boston | 2028 Summer Intern | 2026-12-02 |
-| [Guggenheim Securities](https://www.bellavego.com/firms/guggenheim-securities/2028-summer?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | 2028 Guggenheim Securities Investment Banking Summer Analyst - Boston Technology | Boston | 2028 Summer Intern | 2026-12-02 |
 | [Capstone Partners](https://www.bellavego.com/firms/capstone-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Capstone Partners - Summer Internship 2028 - Investment Banking | Boston +more | 2028 Summer Intern | 2026-12-02 |
 | [Artisan Partners](https://www.bellavego.com/firms/artisan-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Analyst - Global Special Situations | Boston | 2+ yrs | 2026-12-02 |
 | [Moelis](https://www.bellavego.com/firms/moelis/2028-summer?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | 2028 Summer Analyst, Investment Banking - Boston | Boston | 2028 Summer Intern | 2026-12-02 |
-| [Columbia Threadneedle](https://www.bellavego.com/firms/columbia-threadneedle?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | ETF Capital Markets Associate | Boston | 2+ yrs | 2026-12-02 |
-| Brown Advisory | Associate Portfolio Manager | Boston | 3+ yrs | 2026-12-01 |
+| [Guggenheim Securities](https://www.bellavego.com/firms/guggenheim-securities/2028-summer?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | 2028 Guggenheim Securities Investment Banking Summer Analyst - Boston Technology | Boston | 2028 Summer Intern | 2026-12-01 |
+| Brown Advisory | Associate Portfolio Manager | Boston | 3+ yrs | 2026-11-30 |
 | [Stifel](https://www.bellavego.com/firms/stifel/2028-summer?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | 2028 Stifel Investment Banking Summer Analyst - Boston | Boston | 2028 Summer Intern | 2026-11-30 |
 | [Franklin Templeton](https://www.bellavego.com/firms/franklin-templeton?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Portfolio & Trading Analyst (Fixed Income) | Boston | 0-2 yrs | 2026-11-25 |
 | [Stifel](https://www.bellavego.com/firms/stifel?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | IB Analyst - Consumer | Boston | None required | 2026-11-24 |
@@ -68,6 +66,12 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 - [Chicago Finance Jobs](../../../chicago-finance-jobs)
 - [Asset Management and Private Markets Jobs](../../../asset-management-jobs)
 - [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
+- [Florida Legal Jobs](../../../florida-legal-jobs)
+- [Equity Research Jobs](../../../equity-research-jobs)
+- [Compliance, Privacy and Risk Jobs](../../../compliance-risk-jobs)
+- [Summer 2027 Finance and Law Internships](../../../summer-2027-internships-finance-law)
+- [California Finance Jobs](../../../california-finance-jobs)
+- [Texas Finance Jobs](../../../texas-finance-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs). Spotted a wrong tag? Open an issue.

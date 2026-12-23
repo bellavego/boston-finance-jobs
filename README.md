@@ -1,6 +1,6 @@
 # Boston Finance Jobs
 
-**84 open roles at 50 employers** · updated December 22, 2026
+**84 open roles at 50 employers** · updated December 23, 2026
 
 Every open finance role in Boston: asset managers, private equity, investment banks and real estate finance.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Bain Capital (7), SDL Search Partners (6), Wellington Management (5), State Street (4), Bain Capital (via Growth Equity Interview Guide) (4), HarbourVest (3), Stifel (3), MFS Investment Management (3)
 
-**8 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
+**7 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
 
@@ -40,7 +40,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Quantitative Trading Analyst | Boston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | *Members only* | Analyst/Associate, Capital Transactions - Workouts | Boston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | *Members only* | Real Estate Performance Associate | Boston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Executive-in-Residence, Office of the CEO | Boston | 8+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| Alumni Ventures (via Growth Equity Interview Guide) | Executive-in-Residence, Office of the CEO | Boston | 8+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/alumni-ventures-via-growth-equity-interv-executive-in-residence-office-of-the-ceo-a40eda3?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | Private Equity-Backed Food Manufacturer (via Charles Aris) | Vice President, Transformation | Boston | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/private-equity-backed-food-manufacturer-vice-president-transformation-6fcf164?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Investment Manager, Private Equity & Alternatives, Family Office (Boston) | Boston | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-investment-manager-private-equity-alternatives-family-office-boston-b2e3982?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | [SDL Search Partners](https://www.bellavego.com/firms/sdl-search-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Assistant Controller | Boston | 8+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/sdl-search-partners-assistant-controller-b94b268?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |

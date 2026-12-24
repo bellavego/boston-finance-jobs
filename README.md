@@ -1,6 +1,6 @@
 # Boston Finance Jobs
 
-**83 open roles at 49 employers** · updated December 23, 2026
+**83 open roles at 49 employers** · updated December 24, 2026
 
 Every open finance role in Boston: asset managers, private equity, investment banks and real estate finance.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Bain Capital (7), SDL Search Partners (6), Wellington Management (5), State Street (4), Bain Capital (via Growth Equity Interview Guide) (4), HarbourVest (3), Stifel (3), MFS Investment Management (3)
 
-**7 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
+**4 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -38,9 +38,9 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | 2028 Private Equity Deal Summer Analyst - Dartmouth | Boston | 2028 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2028-summer/private-equity&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | *Members only* | Private Equity Investment Analyst | Boston | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | *Members only* | Corporate Venture Capital Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=venture-capital&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Quantitative Trading Analyst | Boston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Analyst/Associate, Capital Transactions - Workouts | Boston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=real-estate&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Real Estate Performance Associate | Boston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=real-estate&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| [Wellington Management](https://www.bellavego.com/firms/wellington-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Quantitative Trading Analyst | Boston | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/wellington-management-quantitative-trading-analyst-5cf1305?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| [ORIX Corporation USA](https://www.bellavego.com/firms/orix-corporation-usa?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Analyst/Associate, Capital Transactions - Workouts | Boston | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/orix-corporation-usa-analyst-associate-capital-transactions-workouts-db9656d?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| TA Realty | Real Estate Performance Associate | Boston | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/ta-realty-real-estate-performance-associate-b937b58?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | Private Equity-Backed Food Manufacturer (via Charles Aris) | Vice President, Transformation | Boston | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/private-equity-backed-food-manufacturer-vice-president-transformation-6fcf164?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Investment Manager, Private Equity & Alternatives, Family Office (Boston) | Boston | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-investment-manager-private-equity-alternatives-family-office-boston-b2e3982?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | [SDL Search Partners](https://www.bellavego.com/firms/sdl-search-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Assistant Controller | Boston | 8+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/sdl-search-partners-assistant-controller-b94b268?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
@@ -120,7 +120,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 

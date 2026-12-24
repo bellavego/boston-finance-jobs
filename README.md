@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **7 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
 
-**Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
+**Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs).
 
@@ -34,13 +34,13 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Banker Associate - Mid-Corporate Banking - Associate | Boston | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | 2028 Private Equity Deal Summer Analyst - Dartmouth | Boston | 2028 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Private Equity Investment Analyst | Boston | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Corporate Venture Capital Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Quantitative Trading Analyst | Boston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Analyst/Associate, Capital Transactions - Workouts | Boston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *Members only* | Real Estate Performance Associate | Boston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| *Members only* | Banker Associate - Mid-Corporate Banking - Associate | Boston | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=investment-banking&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| *Members only* | 2028 Private Equity Deal Summer Analyst - Dartmouth | Boston | 2028 Summer Intern | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=2028-summer/private-equity&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| *Members only* | Private Equity Investment Analyst | Boston | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=private-equity&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| *Members only* | Corporate Venture Capital Associate Attorney | Boston | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=venture-capital&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| *Members only* | Quantitative Trading Analyst | Boston | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=sales-trading&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| *Members only* | Analyst/Associate, Capital Transactions - Workouts | Boston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=real-estate&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| *Members only* | Real Estate Performance Associate | Boston | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=real-estate&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | Private Equity-Backed Food Manufacturer (via Charles Aris) | Vice President, Transformation | Boston | 5+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/private-equity-backed-food-manufacturer-vice-president-transformation-6fcf164?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | [Robin Judson Partners](https://www.bellavego.com/firms/robin-judson-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Investment Manager, Private Equity & Alternatives, Family Office (Boston) | Boston | 0-2 yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/robin-judson-partners-investment-manager-private-equity-alternatives-family-office-boston-b2e3982?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | [SDL Search Partners](https://www.bellavego.com/firms/sdl-search-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Assistant Controller | Boston | 8+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/sdl-search-partners-assistant-controller-b94b268?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |

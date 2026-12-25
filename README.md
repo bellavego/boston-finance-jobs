@@ -2,9 +2,9 @@
 
 Finance roles in Boston: asset managers, private equity, investment banks and real estate finance.
 
-**86 open postings from 53 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs)
+**86 open postings from 53 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs)
 
-**6** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) see them now.
+**3** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) see them now.
 
 Jump to: [Closing soonest](#closing-soonest)
 
@@ -13,9 +13,9 @@ Jump to: [Closing soonest](#closing-soonest)
 | *New* | Corporate Venture Capital Associate Attorney | Boston, MA | 3+ yrs | $250K-$325K | 2026-12-24 | [Opens Dec 27](https://www.bellavego.com/finance/experienced/venture-capital?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | *New* | Target Date Funds - Portfolio Manager | Boston, MA | 5+ yrs (est.) | $150K-$300K | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/finance/experienced/asset-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | *New* | Vice President, Credit Analyst (Leveraged Finance, Loans / HY Bonds) | Boston, MA | 5+ yrs (est.) |  | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *New* | 2028 Private Equity Deal Summer Analyst - Dartmouth | Boston, MA | Summer 2028 | $115K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/internships/2028-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *New* | Private Equity Investment Analyst | Boston, MA | 0-2 yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/entry-level/private-equity?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
-| *New* | Banker Associate - Mid-Corporate Banking - Associate | Boston, MA | 2+ yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/experienced/investment-banking?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| Audax Group | 2028 Private Equity Deal Summer Analyst - Dartmouth | Boston, MA | Summer 2028 | $115K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| Union Park Capital | Private Equity Investment Analyst | Boston, MA | 0-2 yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/union-park-capital-private-equity-investment-analyst-d7b61b4?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
+| [JPMorgan Chase](https://www.bellavego.com/firms/jpmorgan-chase?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Banker Associate - Mid-Corporate Banking - Associate | Boston, MA | 2+ yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/jpmorgan-chase-banker-associate-mid-corporate-banking-associate-278dc1f?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | [Wellington Management](https://www.bellavego.com/firms/wellington-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Quantitative Trading Analyst | Boston, MA | 5+ yrs |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/wellington-management-quantitative-trading-analyst-5cf1305?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | [ORIX Corporation USA](https://www.bellavego.com/firms/orix-corporation-usa?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | Analyst/Associate, Capital Transactions - Workouts | Boston, MA | 2+ yrs | $75K-$110K | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/orix-corporation-usa-analyst-associate-capital-transactions-workouts-db9656d?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
 | TA Realty | Real Estate Performance Associate | Boston, MA | 2+ yrs (est.) |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/ta-realty-real-estate-performance-associate-b937b58?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) |
@@ -105,6 +105,7 @@ Jump to: [Closing soonest](#closing-soonest)
 | Dec 31, 2026 | MFS Investment Management | 1 |
 | Dec 31, 2026 | [Piper Sandler](https://www.bellavego.com/firms/piper-sandler/2028-summer?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | 1 |
 | Jan 2, 2027 | Harris Williams | 1 |
+| Jan 5, 2027 | Audax Group | 1 |
 | Jan 29, 2027 | MFS Investment Management | 2 |
 | Feb 3, 2027 | [State Street](https://www.bellavego.com/firms/state-street?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs) | 1 |
 

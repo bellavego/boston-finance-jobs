@@ -2,9 +2,9 @@
 
 Finance roles in Boston: asset managers, private equity, investment banks and real estate finance.
 
-**90 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 27, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-search).
+**90 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-search).
 
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (10)](#first-jobs-0-2-years-10) · [Internships and summer programs (27)](#internships-and-summer-programs-27) · [2-5 years (41)](#2-5-years-41) · [6+ years and senior titles (12)](#6-years-and-senior-titles-12)
+Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (10)](#first-jobs-0-2-years-10) · [Internships and summer programs (27)](#internships-and-summer-programs-27) · [2-5 years (41)](#2-5-years-41) · [6+ years and senior titles (12)](#6-years-and-senior-titles-12) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closing in the next 7 days (4 jobs)**
 
@@ -22,11 +22,11 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (10
 - [Summer 2028 Internship - Fundamental](https://www.bellavego.com/jobs/weiss-asset-management-summer-2028-internship-fundamental-36f6db5?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · Weiss Asset Management · Boston, MA · posted Dec 18
 - [Fixed Income Quantitative Analyst](https://www.bellavego.com/jobs/victory-capital-fixed-income-quantitative-analyst-af8c065?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · Victory Capital · Boston, MA · posted Dec 18
 
-**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-new). 7-day trial, card needed, then $17 a month.
+**Members can open 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). 7-day trial, card needed, then $17 a month.
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [2027 Finance New Grad and Entry-Level Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**90 open postings from 57 employers on our board**.
+**91 open postings from 58 employers on our board**.
 
 **Employers with the most open roles:** Bain Capital (7), Wellington Management (5), Fidelity Investments (3), HarbourVest (3), MFS Investment Management (3), State Street (3). 50 postings state pay and 8 state a closing date.
 
@@ -149,6 +149,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | Creative Financial Staffing | [Corporate Controller / Real Estate Private Equity](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-corporate-controller-real-estate-private-equity-8ce1b8f?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA | 7+ yrs | $150K-$175K | Nov 2 | [Apply](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-corporate-controller-real-estate-private-equity-8ce1b8f?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
 | Creative Financial Staffing | [Family Office CFO](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-family-office-cfo-19b9b8a?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA | 10+ yrs (est.) | $200K-$300K | Nov 2 | [Apply](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-family-office-cfo-19b9b8a?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
 | Navan | [Director of Private Equity Partnerships](https://www.bellavego.com/jobs/navan-director-of-private-equity-partnerships-1f0762b?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA +1 | 8+ yrs | $167K-$372K | Oct 29 | [Apply](https://www.bellavego.com/jobs/navan-director-of-private-equity-partnerships-1f0762b?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
+
+## New in the last 3 days (1)
+
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+
+| Role | Location | Link |
+|---|---|---|
+| Vice President, Quantitative Researcher | Boston, MA | [Opens Dec 30](https://www.bellavego.com/finance/experienced/hedge-funds?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=719fe21&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked-trial) |
 
 ## How to read this list
 

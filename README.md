@@ -2,7 +2,7 @@
 
 Finance roles in Boston: asset managers, private equity, investment banks and real estate finance.
 
-**107 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-search).
+**107 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/boston?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 2 newest roles here now ([titles](#new-in-the-last-3-days-2)).
 
@@ -24,12 +24,6 @@ Jump to: [First jobs, 0-2 years (15)](#first-jobs-0-2-years-15) · [Internships 
 - [Banker Associate - Mid-Corporate Banking - Associate](https://www.bellavego.com/jobs/jpmorgan-chase-banker-associate-mid-corporate-banking-associate-278dc1f?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · JPMorgan Chase · Boston, MA · 2+ yrs (est.) · posted Dec 22
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
-
-**110 open postings from 72 employers on our board** (109 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Bain Capital (7), Fidelity Investments (5), Wellington Management (5), JPMorgan Chase (4), State Street (4), HarbourVest (3). 63 postings state pay and 5 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/boston-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -174,6 +168,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 |---|---|---|---|
 | 2027 Corporate Summer Internship Program- Corporate Banking | Boston, MA | Summer 2027 | [Opens Jan 1](https://www.bellavego.com/internships/2027-summer/investment-banking?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b772395&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked-trial) |
 | Asset & Wealth Management, Private Wealth Advisor, Vice President | Boston, MA | 5+ yrs (est.) | [Opens Jan 3](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=a720676&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked-trial) |
+
+## This list in numbers
+
+**110 open postings from 72 employers on our board** (109 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Bain Capital (7), Fidelity Investments (5), Wellington Management (5), JPMorgan Chase (4), State Street (4), HarbourVest (3). 63 postings state pay and 5 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/boston-finance-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 

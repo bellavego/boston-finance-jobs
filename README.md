@@ -2,7 +2,7 @@
 
 Finance roles in Boston: asset managers, private equity, investment banks and real estate finance.
 
-**107 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/boston?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-search).
+**106 jobs free to read.** Updated January 1, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/boston?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
 
@@ -21,7 +21,7 @@ Finance roles in Boston: asset managers, private equity, investment banks and re
 - **Jan 29** · [Fixed Income Research Analyst - Municipal Bonds](https://www.bellavego.com/jobs/mfs-investment-management-fixed-income-research-analyst-municipal-bonds-22cb0d5?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-closing) · MFS Investment Management · Boston, MA · 3+ yrs (est.) · $208K a year · 1 more in the tables below
 - [More closing dates](#more-closing-dates)
 
-Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships and summer programs (27)](#internships-and-summer-programs-27) · [2-5 years (49)](#2-5-years-49) · [6+ years and senior titles (17)](#6-years-and-senior-titles-17) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+Jump to: [First jobs, 0-2 years (13)](#first-jobs-0-2-years-13) · [Internships and summer programs (27)](#internships-and-summer-programs-27) · [2-5 years (49)](#2-5-years-49) · [6+ years and senior titles (17)](#6-years-and-senior-titles-17) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -33,7 +33,7 @@ Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships 
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.deadlines).
 
-## First jobs, 0-2 years (14)
+## First jobs, 0-2 years (13)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -50,7 +50,6 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Cambridge Associates](https://www.bellavego.com/firms/cambridge-associates?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.firm) | [Investment Analyst/Associate, Secondaries](https://www.bellavego.com/jobs/cambridge-associates-investment-analyst-associate-secondaries-bf34685?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA | None required |  | Nov 23 | [Apply](https://www.bellavego.com/jobs/cambridge-associates-investment-analyst-associate-secondaries-bf34685?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
 | Volition Capital | [2027 Analyst](https://www.bellavego.com/jobs/volition-capital-2027-analyst-3db41c8?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA | Class of 2027 |  | Aug 27 | [Apply](https://www.bellavego.com/jobs/volition-capital-2027-analyst-3db41c8?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
 | [SDL Search Partners](https://www.bellavego.com/firms/sdl-search-partners?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.firm) | [Financial Reporting Associate - Private Equity](https://www.bellavego.com/jobs/sdl-search-partners-financial-reporting-associate-private-equity-75faab1?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA | 1+ yr |  | Dec 19 | [Apply](https://www.bellavego.com/jobs/sdl-search-partners-financial-reporting-associate-private-equity-75faab1?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
-| [Cambridge Associates](https://www.bellavego.com/firms/cambridge-associates?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.firm) | [Analyst, Secondaries Investing](https://www.bellavego.com/jobs/cambridge-associates-via-growth-equity-i-analyst-secondaries-investing-3e058cd?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA | None required |  | Nov 29 | [Apply](https://www.bellavego.com/jobs/cambridge-associates-via-growth-equity-i-analyst-secondaries-investing-3e058cd?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
 
 ## Internships and summer programs (27)
 
@@ -170,7 +169,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 ## This list in numbers
 
-**109 open postings from 71 employers on our board** (108 different jobs; some are posted once per office).
+**108 open postings from 70 employers on our board** (107 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Bain Capital (7), Fidelity Investments (5), Wellington Management (5), JPMorgan Chase (4), State Street (4), HarbourVest (3). 67 postings state pay and 5 state a closing date.
 

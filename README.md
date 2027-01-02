@@ -11,15 +11,16 @@ Finance roles in Boston: asset managers, private equity, investment banks and re
 - [Merrill Wealth Management Client Associate - Advisor Development Program](https://www.bellavego.com/jobs/bank-of-america-merrill-wealth-management-client-associate-advisor-development-program-e9438b7?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · Bank of America · Boston, MA · 1+ yr · $75K a year · posted Dec 24
 - [Private Wealth Management Client Relationship Analyst](https://www.bellavego.com/jobs/morgan-stanley-private-wealth-management-client-relationship-analyst-b0d7ed4?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · Morgan Stanley · Boston, MA · 0-2 yrs (est.) · posted Dec 23
 - [2027 Corporate Summer Internship Program- Corporate Banking](https://www.bellavego.com/jobs/wilmington-trust-2027-corporate-summer-internship-program-corporate-banking-b772395?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · Wilmington Trust · Boston, MA · Summer 2027 · $37K-$58K yearly rate · posted Dec 29
-- [Target Date Funds - Portfolio Manager](https://www.bellavego.com/jobs/fidelity-investments-target-date-funds-portfolio-manager-66ff55d?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · Fidelity Investments · Boston, MA · 5+ yrs (est.) · $150K-$300K a year · posted Dec 23
 - [Investment and Trust Administrator](https://www.bellavego.com/jobs/rockland-trust-investment-and-trust-administrator-854b1c7?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · Rockland Trust · Boston, MA · 2+ yrs · posted Dec 23
+- [Banker Associate - Mid-Corporate Banking - Associate](https://www.bellavego.com/jobs/jpmorgan-chase-banker-associate-mid-corporate-banking-associate-278dc1f?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-free) · JPMorgan Chase · Boston, MA · 2+ yrs (est.) · posted Dec 22
 
-**Closing in the next 31 days (4 jobs)**
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
+
+**Closing in the next 60 days (4 jobs)**
 
 - **Jan 2** · [2028 M&A Summer Analyst / Boston](https://www.bellavego.com/jobs/harris-williams-2028-m-a-summer-analyst-boston-8a2fd87?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-closing) · Harris Williams · Boston, MA +1 · Summer 2028 · $110K yearly rate
-- **Jan 5** · [2028 Private Equity Deal Summer Analyst - Dartmouth](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-closing) · Audax Group · Boston, MA · Summer 2028 · $115K yearly rate
 - **Jan 29** · [Fixed Income Research Analyst - Municipal Bonds](https://www.bellavego.com/jobs/mfs-investment-management-fixed-income-research-analyst-municipal-bonds-22cb0d5?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-closing) · MFS Investment Management · Boston, MA · 3+ yrs (est.) · $208K a year · 1 more in the tables below
-- [More closing dates](#more-closing-dates)
+- **Feb 3** · [Senior Quantitative Researcher, VP](https://www.bellavego.com/jobs/state-street-senior-quantitative-researcher-vp-8e37d76?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-closing) · State Street · Boston, MA · 5+ yrs (est.) · $110K-$189K a year
 
 Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships and summer programs (27)](#internships-and-summer-programs-27) · [2-5 years (50)](#2-5-years-50) · [6+ years and senior titles (17)](#6-years-and-senior-titles-17) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
@@ -29,7 +30,7 @@ Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships 
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Feb 3 | State Street | [Senior Quantitative Researcher, VP](https://www.bellavego.com/jobs/state-street-senior-quantitative-researcher-vp-8e37d76?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.closing) |
+| Jan 5 | Audax Group | [2028 Private Equity Deal Summer Analyst - Dartmouth](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.closing) |
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.deadlines).
 
@@ -188,6 +189,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.answers).
 

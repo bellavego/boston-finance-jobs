@@ -4,7 +4,7 @@ Finance roles in Boston: asset managers, private equity, investment banks and re
 
 **112 jobs free to read.** Updated January 2, 2027, once a day. [Search and filter](https://www.bellavego.com/finance/boston?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-search).
 
-**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 3 newest roles here now ([titles](#new-in-the-last-3-days-3)).
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 4 newest roles here now ([titles](#new-in-the-last-3-days-4)).
 
 **Posted since Dec 23: 9 jobs**
 
@@ -22,7 +22,7 @@ Finance roles in Boston: asset managers, private equity, investment banks and re
 - **Jan 29** · [Fixed Income Research Analyst - Municipal Bonds](https://www.bellavego.com/jobs/mfs-investment-management-fixed-income-research-analyst-municipal-bonds-22cb0d5?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-closing) · MFS Investment Management · Boston, MA · 3+ yrs (est.) · $208K a year · 1 more in the tables below
 - **Feb 3** · [Senior Quantitative Researcher, VP](https://www.bellavego.com/jobs/state-street-senior-quantitative-researcher-vp-8e37d76?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.top-closing) · State Street · Boston, MA · 5+ yrs (est.) · $110K-$189K a year
 
-Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships and summer programs (27)](#internships-and-summer-programs-27) · [2-5 years (53)](#2-5-years-53) · [6+ years and senior titles (18)](#6-years-and-senior-titles-18) · [New in the last 3 days (3)](#new-in-the-last-3-days-3)
+Jump to: [First jobs, 0-2 years (14)](#first-jobs-0-2-years-14) · [Internships and summer programs (27)](#internships-and-summer-programs-27) · [2-5 years (53)](#2-5-years-53) · [6+ years and senior titles (18)](#6-years-and-senior-titles-18) · [New in the last 3 days (4)](#new-in-the-last-3-days-4)
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -166,19 +166,20 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | Creative Financial Staffing | [Family Office CFO](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-family-office-cfo-5b45dc2?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA | 15+ yrs | $200K-$300K | Dec 8 | [Apply](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-family-office-cfo-5b45dc2?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
 | Creative Financial Staffing | [Family Office CFO](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-family-office-cfo-19b9b8a?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.role) | Boston, MA | 10+ yrs (est.) | $200K-$300K | Nov 2 | [Apply](https://www.bellavego.com/jobs/creative-financial-staffing-via-creative-family-office-cfo-19b9b8a?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.apply) |
 
-## New in the last 3 days (3)
+## New in the last 3 days (4)
 
 These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Level | Link |
 |---|---|---|---|
+| 2028 / Americas / Asset & Wealth Management, Financial Planning / Summer Analyst | Boston, MA | Summer 2028 | [Opens Jan 5](https://www.bellavego.com/internships/2028-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=0824ff7&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked-trial) |
 | 2028 / Americas / Asset & Wealth Management, Private Wealth Management / Summer Analyst | Boston, MA | Summer 2028 | [Opens Jan 5](https://www.bellavego.com/internships/2028-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=aca73e4&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked-trial) |
 | 2028 / Americas / Boston / FICC and Equities, Sales and Trading / Summer Analyst | Boston, MA | Summer 2028 | [Opens Jan 4](https://www.bellavego.com/internships/2028-summer/sales-trading?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=b694794&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked-trial) |
 | Asset & Wealth Management, Private Wealth Advisor, Vice President | Boston, MA | 4+ yrs | [Opens Jan 3](https://www.bellavego.com/finance/experienced/wealth-management?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=a720676&utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.locked-trial) |
 
 ## This list in numbers
 
-**116 open postings from 73 employers on our board** (115 different jobs; some are posted once per office).
+**117 open postings from 73 employers on our board** (116 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Bain Capital (7), Fidelity Investments (5), Wellington Management (5), JPMorgan Chase (4), State Street (4), HarbourVest (3). 72 postings state pay and 5 state a closing date.
 
@@ -198,7 +199,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.trial) with a Google account, no card.
+A free account adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=boston-finance-jobs&utm_content=boston-finance-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
